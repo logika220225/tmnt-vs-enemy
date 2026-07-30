@@ -6,6 +6,10 @@ from items import Sword, Bow
 from world import Level
 from ui import HUD, GameOverScreen, VictoryScreen, StartScreen
 
+pygame.mixer.init()
+pygame.mixer.music.load('assets/bg tmnt.mp3')
+pygame.mixer.music.play(-1)
+pygame.mixer.music.set_volume(0.2)
 
 class Game:
     def __init__(self):
